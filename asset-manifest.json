@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/budget-calculator/static/css/main.fcb61bf7.css",
+    "main.js": "/budget-calculator/static/js/main.d6f90223.js",
+    "static/js/453.850131a7.chunk.js": "/budget-calculator/static/js/453.850131a7.chunk.js",
+    "index.html": "/budget-calculator/index.html",
+    "main.fcb61bf7.css.map": "/budget-calculator/static/css/main.fcb61bf7.css.map",
+    "main.d6f90223.js.map": "/budget-calculator/static/js/main.d6f90223.js.map",
+    "453.850131a7.chunk.js.map": "/budget-calculator/static/js/453.850131a7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fcb61bf7.css",
+    "static/js/main.d6f90223.js"
+  ]
+}
